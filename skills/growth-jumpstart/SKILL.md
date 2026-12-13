@@ -66,7 +66,7 @@ Turn the diagnosis into four weeks, at most three focus areas, ordered by expect
 - Week 1 always includes getting any missing numbers and starting the daily revenue action.
 - Each focus area has a weekly target number.
 - One channel to dominate rather than five to sprinkle.
-- One experiment at a time; for ideas, suggest `outrageous-lab`. For copy fixes, `page-writer` or `clarity-check`. If the diagnosis shows an unclear message, `brand-message` first.
+- One experiment at a time; for ideas, suggest `outrageous-lab`. For copy fixes, `page-writer` or `clarity-check`. If the diagnosis shows an unclear message, `brand-message` first. If the real problem is no focus (too many priorities, no agreed obstacle), `strategy-kernel` before the plan.
 
 ## Output
 

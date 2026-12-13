@@ -94,7 +94,7 @@ Test: the business and the customer both understand what's happening and are gla
 - …
 ```
 
-End with which experiment to start this week and why. One running experiment beats three planned ones.
+End with which experiment to start this week and why. One running experiment beats three planned ones. When an experiment needs a finished creative piece (a video, a manifesto, a stunt page), `creative-process` takes it from idea to done.
 
 ## Fast-response mode
 

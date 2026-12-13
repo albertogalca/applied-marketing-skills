@@ -1,6 +1,6 @@
 ---
 name: brand-message
-description: "Build the core message of any online business (SaaS, app, directory, service, newsletter, shop): who it is for, the promise, the position against alternatives, the one core idea, a story-based message script and the one-liner, saved as reusable sound bites. Use it whenever someone asks how to describe their business, what their tagline, headline or positioning should be, who their product is for, why people don't get what they do, or before writing any page, listing, pitch or campaign when no clear message exists yet. Also use it when a business tries to speak to everyone, lists features instead of a promise, or sounds like every competitor."
+description: "Build the core message of any online business (SaaS, app, directory, service, newsletter, shop): who it is for, the promise, the position against alternatives, the one core idea, a story-based message script and the one-liner, saved as reusable sound bites. Use it whenever someone asks how to describe their business, what their tagline or headline should be, who their product is for, why people don't get what they do, or before writing any page, listing, pitch or campaign when no clear message exists yet. Also use it when a business tries to speak to everyone, lists features instead of a promise, or sounds like every competitor. If the category or the real competitors are still undecided, run positioning first."
 ---
 
 # Brand message
@@ -19,6 +19,7 @@ Work in the user's language. Write the sound bites in the language the business 
 Look for `.agents/product-marketing.md` (also `.claude/product-marketing.md`) in the project. It is the shared marketing context that other marketing skills read.
 
 - **If it exists**, read it first. Reuse what it already says about audience, problems, competitors and customer language. Do not ask for what is already there.
+- **If it has a `## Positioning` section** (written by the `positioning` skill), build on it: its best-fit customers, alternatives, value themes and category are decided. Don't redo them; turn them into a promise and a story.
 - **If it has a `## Message` section**, this is an update: show the current sound bites and ask what changed (new audience, new offer, poor results) before redoing anything.
 - **If it does not exist**, gather the inputs below. If there is a codebase, website or listing, draft from it first and ask the user to correct, because reacting to a draft is faster than answering a blank questionnaire.
 
@@ -42,7 +43,9 @@ Ask: what change does this business make in someone's life or work? Then define 
 - Write a short **not-for list**: who this is deliberately not for. Saying no is what makes the message sharp for the people it is for.
 - Test: "Who would miss this if it disappeared tomorrow?" If there is no clear answer, the audience is still too vague.
 
-Details and the worldview checklist: `references/positioning.md`.
+If `## Positioning` names best-fit customers, start from them and add the worldview; don't pick a different audience without saying why.
+
+Details and the worldview checklist: `references/audience-and-promise.md`.
 
 ### 2. The promise
 
@@ -54,7 +57,11 @@ The last blank is a feeling or a status, not a feature: more control, less worry
 
 ### 3. The position
 
-List the real alternatives the buyer weighs. Pick two axes buyers care about where the business sits at an extreme that others avoid (for example: speed and privacy, depth and simplicity, price and hand-holding). The claim on each axis must be true and visible in the product. Write one line: "Unlike ___, we ___." Axis list and rules: `references/positioning.md`.
+The position says what the business is and what it beats. It's decided by the `positioning` skill (category, alternatives, unique value), not here.
+
+- **If `## Positioning` exists**, carry it over in one line: "Unlike <the top alternative>, we <the main value theme>." Keep its category name; the message must not quietly reframe it.
+- **If it doesn't exist and the position is genuinely unclear** (prospects compare the business to the wrong thing, the category is undecided, the founder names five different competitors), say so and recommend running `positioning` first. A message built on an undecided position gets rewritten later.
+- **Otherwise**, use the quick version: list the real alternatives the buyer weighs, pick two axes buyers care about where the business sits at an extreme others avoid (for example: speed and privacy, depth and simplicity, price and hand-holding), and write "Unlike ___, we ___." The claim must be true and visible in the product. Axis list and rules: `references/audience-and-promise.md`.
 
 ### 4. The core idea
 
@@ -140,10 +147,11 @@ If there is no project folder (for example a chat about a business idea), give t
 
 Repetition is the point. The audience needs to meet the same phrases many times before they remember them, and the founder gets bored long before the market does. Tell the user to change sound bites when results say so, not when they feel tired of them.
 
-Other skills in this set read the `## Message` section:
+Upstream, `positioning` decides the category and competitive frame this message builds on, and `strategy-kernel` decides where the business focuses. Other skills in this set read the `## Message` section:
 - `clarity-check` reviews any asset against it.
 - `page-writer` turns it into pages, listings, onboarding and emails.
 - `word-of-mouth`, `outrageous-lab` and `growth-jumpstart` use the audience, promise and position.
+- `brand-identity` checks that the name, icon and every touchpoint express it; `cultural-brand` adds the story and stance for brands people use to express who they are; `creative-process` makes individual creative pieces from it.
 
 ## Examples by business type
 
