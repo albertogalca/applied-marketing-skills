@@ -1,0 +1,12 @@
+{
+  "name": "applied-marketing-skills",
+  "description": "Eleven skills that turn marketing, strategy and creativity books into step-by-step work for any online business: strategy, positioning, message, brand identity, cultural brand, pages, clarity reviews, creative work, growth, word of mouth and bold experiments",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alberto Gallego"
+  },
+  "homepage": "https://github.com/albertogalca/applied-marketing-skills",
+  "repository": "https://github.com/albertogalca/applied-marketing-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}

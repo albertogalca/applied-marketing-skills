@@ -1,0 +1,18 @@
+{
+  "name": "applied-marketing-skills",
+  "owner": {
+    "name": "Alberto Gallego"
+  },
+  "metadata": {
+    "description": "Agent skills that turn marketing, strategy and creativity books into step-by-step work for any online business",
+    "version": "1.0.0",
+    "repository": "https://github.com/albertogalca/applied-marketing-skills"
+  },
+  "plugins": [
+    {
+      "name": "applied-marketing-skills",
+      "description": "Eleven skills: strategy-kernel, positioning, brand-message, brand-identity, cultural-brand, page-writer, clarity-check, creative-process, growth-jumpstart, word-of-mouth and outrageous-lab",
+      "source": "./"
+    }
+  ]
+}

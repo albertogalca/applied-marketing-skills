@@ -51,7 +51,22 @@ The skills read and write `.agents/product-marketing.md` in your project, the sa
 
 ## Install
 
-With the [skills CLI](https://github.com/vercel-labs/skills):
+In Claude Code, as a plugin:
+
+```
+/plugin install applied-marketing-skills --marketplace albertogalca/applied-marketing-skills
+```
+
+Or in two steps, on any version with plugins:
+
+```
+/plugin marketplace add albertogalca/applied-marketing-skills
+/plugin install applied-marketing-skills@applied-marketing-skills
+```
+
+The skills then show as `applied-marketing-skills:<skill>`, such as `/applied-marketing-skills:positioning`, so they never clash with skills of the same name from other sources.
+
+With the [skills CLI](https://github.com/vercel-labs/skills), for any agent:
 
 ```bash
 npx skills add albertogalca/applied-marketing-skills
